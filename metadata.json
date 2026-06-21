@@ -1,0 +1,6 @@
+{
+  "name": "Video Hub",
+  "description": "A dynamic video and website hub configurable via Google Sheets, featuring custom ads and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
